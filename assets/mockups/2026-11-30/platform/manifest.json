@@ -1,7 +1,10 @@
 {
   "week_id": "2026-11-30",
-  "generated_at": "2026-11-30 08:23 SAST",
+  "generated_at": "2026-12-02 17:52 SAST",
+  "revision": "Christel 30 Nov notes, revised 2 Dec 2026",
   "folder_url": "https://drive.google.com/drive/folders/1Js3YSVDSc6bM7utt-mwnswyIVv55SL5F",
+  "week_folder_url": "https://drive.google.com/drive/folders/1dJW_pTOmqa_nvI9fX5K5_2hA91xpBolQ",
+  "drive_note": "Drive copies are palette-compressed PNGs (Drive upload size limit); full-quality PNGs are on the page and the box.",
   "posts": [
     {
       "id": "W1",
@@ -10,17 +13,18 @@
       "title": "New month, your own door",
       "platform": "instagram",
       "platform_label": "Instagram",
-      "caption": "1 December. A good day to give your team its own door. 🔑\n\nTwo private offices are open at The Village Hub:\n→ Office 6 · a 6-seater · R20,950 a month\n→ Office 11 · a 2-seater · R7,500 a month\n\nFurnished, cleaned and connected, with 24/7 secure access, free parking, coffee all day and meeting rooms to book downstairs. Prices exclude 15% VAT. 3-month minimum, then month to month. ☕\n\nBook a viewing through the link in our bio, or WhatsApp +27 63 260 3513 📍\n\n#OfficeSpaceStellenbosch #PrivateOffice #Stellenbosch #NooitgedachtVillage #TheVillageHub",
+      "caption": "A good day to give your team its own door. 🔑\n\nTwo private offices are open at The Village Hub:\n→ Office 6 · a 6-seater · R20,950 a month\n→ Office 11 · a 2-seater · R7,500 a month\n\nFurnished, cleaned and connected, with 24/7 secure access, free parking, coffee all day and meeting rooms to book on the same floor. Prices exclude 15% VAT. 3-month minimum, then month to month. ☕\n\nBook a viewing through the link in our bio, or WhatsApp +27 63 260 3513 📍\n\n#OfficeSpaceStellenbosch #PrivateOffice #Stellenbosch #NooitgedachtVillage #TheVillageHub",
       "anchor": "#post-W1",
       "anchor_url": "https://marius-commits.github.io/village-hub-content-strategy/#post-W1",
       "photo": "assets/A1-office6-room-feed-1080x1350.jpg",
       "text_only": false,
-      "generated_at": "2026-11-30 08:22 SAST",
+      "generated_at": "2026-12-02 17:52 SAST",
       "file": "W1-Tue-1-Dec-0830-SAST-instagram.png",
-      "box_path": "/workspace/village-hub/photos-incoming/mockups/2026-11-30/platform/W1-Tue-1-Dec-0830-SAST-instagram.png",
+      "box_path": "/workspace/village-hub/photos-incoming/mockups/2026-11-30/revised/W1-Tue-1-Dec-0830-SAST-instagram.png",
       "site_path": "assets/mockups/2026-11-30/platform/W1-Tue-1-Dec-0830-SAST-instagram.png",
-      "drive_id": "1lNMXqxOqrlUN1PmyBchzacrV9DfE4RzW",
-      "drive_url": "https://drive.google.com/file/d/1lNMXqxOqrlUN1PmyBchzacrV9DfE4RzW/view"
+      "revised": true,
+      "drive_id": null,
+      "drive_url": null
     },
     {
       "id": "W1",
@@ -48,17 +52,18 @@
       "title": "Office 6 for a team of four to six",
       "platform": "linkedin",
       "platform_label": "LinkedIn",
-      "caption": "Four to six people, still working from four to six different places?\n\nOffice 6 at The Village Hub is a private 6-seater in Nooitgedacht Village, Stellenbosch. It comes furnished, cleaned and connected, with 24/7 secure access and free parking for the whole team.\n\nR20,950 a month excl. VAT, which is about R3,490 per person with six in it. 3-month minimum, then month to month.\n\nWhen a client visits, the Village Boardroom (12 seats) and the Village Chamber (10 seats) can be booked by the hour downstairs.\n\nIf you’d like to start January in one room, December is a good month to view it.\n\nBook a viewing: villagehub.co.za/private-offices-stellenbosch\nWhatsApp: +27 63 260 3513\n\n#Stellenbosch #OfficeSpace #SmallBusinessSA #CapeWinelands",
+      "caption": "Four to six people, still working from four to six different places?\n\nOffice 6 at The Village Hub is a private 6-seater in Nooitgedacht Village, Stellenbosch. It comes furnished, cleaned and connected, with 24/7 secure access and free parking for the whole team.\n\nR20,950 a month excl. VAT, which is about R3,490 per person with six in it. 3-month minimum, then month to month.\n\nWhen a client visits, the Village Boardroom (12 seats) and the Village Chamber (10 seats) can be booked by the hour on the same floor.\n\nIf you’d like to start January in one room, December is a good month to view it.\n\nBook a viewing: villagehub.co.za/private-offices-stellenbosch\nWhatsApp: +27 63 260 3513\n\n#Stellenbosch #OfficeSpace #SmallBusinessSA #CapeWinelands",
       "anchor": "#post-W2",
       "anchor_url": "https://marius-commits.github.io/village-hub-content-strategy/#post-W2",
       "photo": "assets/A1-office6-desks-feed-1080x1350.jpg",
       "text_only": false,
-      "generated_at": "2026-11-30 08:22 SAST",
+      "generated_at": "2026-12-02 17:52 SAST",
       "file": "W2-Tue-1-Dec-1000-SAST-linkedin.png",
-      "box_path": "/workspace/village-hub/photos-incoming/mockups/2026-11-30/platform/W2-Tue-1-Dec-1000-SAST-linkedin.png",
+      "box_path": "/workspace/village-hub/photos-incoming/mockups/2026-11-30/revised/W2-Tue-1-Dec-1000-SAST-linkedin.png",
       "site_path": "assets/mockups/2026-11-30/platform/W2-Tue-1-Dec-1000-SAST-linkedin.png",
-      "drive_id": "1yPc4x1nkjQ3irLpMJgMUJ5RewfsBFEYF",
-      "drive_url": "https://drive.google.com/file/d/1yPc4x1nkjQ3irLpMJgMUJ5RewfsBFEYF/view"
+      "revised": true,
+      "drive_id": null,
+      "drive_url": null
     },
     {
       "id": "W3",
@@ -108,14 +113,15 @@
       "caption": "A Stellenbosch business address from R595 a month 📍\n\nVillage Address gives your company a real address at The Village Hub, Nooitgedacht Village, for your website, invoices and Google profile. Mail and parcels are received on site, with a same-day WhatsApp photo, and one hot desk day a month is included. R595 a month excl. VAT, 3-month minimum.\n\nNeed it as your registered CIPC / SARS address too? Add it for R250 a month, or choose Village Virtual Pro (R1,695 a month), which includes it. Apply online.",
       "anchor": "#post-W5",
       "anchor_url": "https://marius-commits.github.io/village-hub-content-strategy/#post-W5",
-      "photo": "assets/stairs-meeting-gbp-1200x900.jpg",
+      "photo": "assets/A5-village-boardroom-gbp-1200x900.jpg",
       "text_only": false,
-      "generated_at": "2026-11-30 08:22 SAST",
+      "generated_at": "2026-12-02 17:52 SAST",
       "file": "W5-Wed-2-Dec-1100-SAST-gbp.png",
-      "box_path": "/workspace/village-hub/photos-incoming/mockups/2026-11-30/platform/W5-Wed-2-Dec-1100-SAST-gbp.png",
+      "box_path": "/workspace/village-hub/photos-incoming/mockups/2026-11-30/revised/W5-Wed-2-Dec-1100-SAST-gbp.png",
       "site_path": "assets/mockups/2026-11-30/platform/W5-Wed-2-Dec-1100-SAST-gbp.png",
-      "drive_id": "1AfA5sx7zH1OfKp-nI2_3kYX8P21TXSon",
-      "drive_url": "https://drive.google.com/file/d/1AfA5sx7zH1OfKp-nI2_3kYX8P21TXSon/view"
+      "revised": true,
+      "drive_id": null,
+      "drive_url": null
     },
     {
       "id": "W6",
@@ -203,14 +209,15 @@
       "caption": "Your desk in Stellenbosch for under R100 a day. 🌿\n\nVillage Local is any hot desk, every weekday, for R1,500 a month instead of R3,000. That’s 50% off for 12 months for new members who sign up by 31 December, and it’s limited to 12 spots. Wi-Fi, coffee and free parking included, no minimum commitment. Prices exclude VAT. ☕\n\nJust need a day? R250, or R60 an hour.\n\nThe Foundry, Nooitgedacht Village. Sign up through the link in our bio, or WhatsApp +27 63 260 3513 📍\n\n#Stellenbosch #Coworking #HotDesk #RemoteWorkSA #TheVillageHub",
       "anchor": "#post-W9",
       "anchor_url": "https://marius-commits.github.io/village-hub-content-strategy/#post-W9",
-      "photo": "assets/foundry-lawn-feed-1080x1350.jpg",
+      "photo": "assets/hotdesks-1-feed-1080x1350.jpg",
       "text_only": false,
-      "generated_at": "2026-11-30 08:22 SAST",
+      "generated_at": "2026-12-02 17:52 SAST",
       "file": "W9-Fri-4-Dec-0830-SAST-instagram.png",
-      "box_path": "/workspace/village-hub/photos-incoming/mockups/2026-11-30/platform/W9-Fri-4-Dec-0830-SAST-instagram.png",
+      "box_path": "/workspace/village-hub/photos-incoming/mockups/2026-11-30/revised/W9-Fri-4-Dec-0830-SAST-instagram.png",
       "site_path": "assets/mockups/2026-11-30/platform/W9-Fri-4-Dec-0830-SAST-instagram.png",
-      "drive_id": "1lBHLDIAKoLdkA2VMOVcE2SXctRyr1pXU",
-      "drive_url": "https://drive.google.com/file/d/1lBHLDIAKoLdkA2VMOVcE2SXctRyr1pXU/view"
+      "revised": true,
+      "drive_id": null,
+      "drive_url": null
     },
     {
       "id": "W9",
@@ -222,14 +229,15 @@
       "caption": "Working from home, a café or the car again this week? 🌿\n\nVillage Local at The Village Hub is any hot desk, every weekday, for R1,500 a month instead of R3,000: 50% off for 12 months for new members who sign up by 31 December. It’s limited to 12 spots. Wi-Fi, coffee, a proper chair and free parking are included, with no minimum commitment.\n\nPrefer fewer days? The 5-day and 10-day plans are 30% off (R700 and R1,120 a month). Or just come in: R60 an hour, R150 for a half day, R250 for the day. All prices exclude VAT.\n\nSign up on our website, or WhatsApp us on +27 63 260 3513.\nThe Foundry, Nooitgedacht Village, Stellenbosch 📍",
       "anchor": "#post-W9",
       "anchor_url": "https://marius-commits.github.io/village-hub-content-strategy/#post-W9",
-      "photo": "assets/foundry-lawn-feed-1080x1350.jpg",
+      "photo": "assets/hotdesks-1-feed-1080x1350.jpg",
       "text_only": false,
-      "generated_at": "2026-11-30 08:22 SAST",
+      "generated_at": "2026-12-02 17:52 SAST",
       "file": "W9-Fri-4-Dec-0830-SAST-facebook.png",
-      "box_path": "/workspace/village-hub/photos-incoming/mockups/2026-11-30/platform/W9-Fri-4-Dec-0830-SAST-facebook.png",
+      "box_path": "/workspace/village-hub/photos-incoming/mockups/2026-11-30/revised/W9-Fri-4-Dec-0830-SAST-facebook.png",
       "site_path": "assets/mockups/2026-11-30/platform/W9-Fri-4-Dec-0830-SAST-facebook.png",
-      "drive_id": "1rGf8ki5dYhmuFUg5j54cM-VdkQ-yVA1s",
-      "drive_url": "https://drive.google.com/file/d/1rGf8ki5dYhmuFUg5j54cM-VdkQ-yVA1s/view"
+      "revised": true,
+      "drive_id": null,
+      "drive_url": null
     },
     {
       "id": "W10",
@@ -241,14 +249,15 @@
       "caption": "50% off a monthly desk in Stellenbosch 📍\n\nNew members who sign up by 31 December 2026 get Village Local (any hot desk, every weekday) for R1,500 a month instead of R3,000, held for 12 months. A dedicated desk is R1,750 instead of R3,500, and the 5- and 10-day plans are 30% off. Limited to 12 spots. Prices exclude VAT. Wi-Fi, coffee and free parking included.",
       "anchor": "#post-W10",
       "anchor_url": "https://marius-commits.github.io/village-hub-content-strategy/#post-W10",
-      "photo": "assets/A3-kitchen-gbp-1200x900.jpg",
+      "photo": "assets/hotdesks-3-gbp-1200x900.jpg",
       "text_only": false,
-      "generated_at": "2026-11-30 08:22 SAST",
+      "generated_at": "2026-12-02 17:52 SAST",
       "file": "W10-Fri-4-Dec-1030-SAST-gbp.png",
-      "box_path": "/workspace/village-hub/photos-incoming/mockups/2026-11-30/platform/W10-Fri-4-Dec-1030-SAST-gbp.png",
+      "box_path": "/workspace/village-hub/photos-incoming/mockups/2026-11-30/revised/W10-Fri-4-Dec-1030-SAST-gbp.png",
       "site_path": "assets/mockups/2026-11-30/platform/W10-Fri-4-Dec-1030-SAST-gbp.png",
-      "drive_id": "19iTBxieP-14jGa4PKTBuTnUDw_aEReOF",
-      "drive_url": "https://drive.google.com/file/d/19iTBxieP-14jGa4PKTBuTnUDw_aEReOF/view"
+      "revised": true,
+      "drive_id": null,
+      "drive_url": null
     },
     {
       "id": "W11",
@@ -288,7 +297,5 @@
       "drive_id": "1E3EzVuYUYTCTFoKDB1SXx3o6yOKv6Vt8",
       "drive_url": "https://drive.google.com/file/d/1E3EzVuYUYTCTFoKDB1SXx3o6yOKv6Vt8/view"
     }
-  ],
-  "week_folder_url": "https://drive.google.com/drive/folders/1dJW_pTOmqa_nvI9fX5K5_2hA91xpBolQ",
-  "drive_note": "Drive copies are palette-compressed PNGs (Drive upload size limit); full-quality PNGs are on the page and the box."
+  ]
 }
